@@ -1,0 +1,17 @@
+{
+  "name": "PaveMetric 3D — Pothole Detection & Area Measurement",
+  "short_name": "PaveMetric",
+  "description": "3D interactive road pothole instance segmentation, perspective homography calibration, photo/video/camera inspection.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0E1117",
+  "theme_color": "#F59E0B",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
