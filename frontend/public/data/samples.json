@@ -1,0 +1,62 @@
+{
+  "images": [
+    {
+      "filename": "calibrated_single_pothole.jpg",
+      "title": "Calibrated Single Pothole (A4 Reference)",
+      "description": "Top-down weathered asphalt with one jagged pothole and flat A4 sheet (exact ground truth: 2016.2 cm\u00b2).",
+      "ground_truth_area_cm2": 2016.2,
+      "ground_truth_count": 1,
+      "has_a4": true,
+      "cal_mode": "auto",
+      "url": "./samples/calibrated_single_pothole.jpg"
+    },
+    {
+      "filename": "multi_pothole_highway.jpg",
+      "title": "Multi-Pothole Highway Lane (3 Severities)",
+      "description": "Three distinct irregular potholes (Low, Moderate & Severe) with A4 reference (total ground truth: 3374.7 cm\u00b2).",
+      "ground_truth_area_cm2": 3374.7,
+      "ground_truth_count": 3,
+      "has_a4": true,
+      "cal_mode": "auto",
+      "url": "./samples/multi_pothole_highway.jpg"
+    },
+    {
+      "filename": "shadow_puddle_stress_test.jpg",
+      "title": "Shadow, Puddle & Crack Stress Test",
+      "description": "Contains 1 real pothole alongside a cast shadow, reflective puddle, linear crack & smooth patch to verify false-positive rejection.",
+      "ground_truth_area_cm2": 1832.4,
+      "ground_truth_count": 1,
+      "has_a4": true,
+      "cal_mode": "auto",
+      "url": "./samples/shadow_puddle_stress_test.jpg"
+    },
+    {
+      "filename": "tilted_perspective_pothole.jpg",
+      "title": "Perspective-Tilted Camera Shot (~32\u00b0 Tilt)",
+      "description": "Tests homography rectification on an angled road frame with skewed A4 sheet (exact planar ground truth: 1813.7 cm\u00b2).",
+      "ground_truth_area_cm2": 1813.7,
+      "ground_truth_count": 1,
+      "has_a4": true,
+      "cal_mode": "auto",
+      "url": "./samples/tilted_perspective_pothole.jpg"
+    },
+    {
+      "filename": "uncalibrated_large_crater.jpg",
+      "title": "Uncalibrated Road Crater (px\u00b2 Guardrail)",
+      "description": "No reference sheet present \u2014 verifies PaveMetric strictly reports px\u00b2 only without fabricating physical cm\u00b2.",
+      "ground_truth_area_cm2": null,
+      "ground_truth_count": 1,
+      "has_a4": false,
+      "cal_mode": "none",
+      "url": "./samples/uncalibrated_large_crater.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "filename": "sample_road_pass.mp4",
+      "title": "Sample Road Inspection Pass (6s MP4)",
+      "description": "Overhead moving pass containing 3 distinct potholes and an A4 sheet for testing video tracking.",
+      "url": "./samples/sample_road_pass.mp4"
+    }
+  ]
+}

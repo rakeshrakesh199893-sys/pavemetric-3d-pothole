@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Local runtime DB & uploads
+backend/pothole_history.db
+backend/pothole_history.db-*
+backend/uploads/
+*.sqlite3
+
+# Large ML weights & training datasets
+backend/models/*.pt
+ml/dataset/images/train/*
+ml/dataset/images/val/*
+ml/dataset/images/test/*
+ml/dataset/labels/train/*
+ml/dataset/labels/val/*
+ml/dataset/labels/test/*
+ml/runs/
+*.pt
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

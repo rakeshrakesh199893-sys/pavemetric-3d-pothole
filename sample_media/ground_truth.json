@@ -1,0 +1,60 @@
+{
+  "calibrated_single_pothole.jpg": {
+    "title": "Calibrated Single Pothole (A4 Reference)",
+    "description": "Top-down weathered asphalt with one jagged pothole and flat A4 sheet (exact ground truth: 2016.2 cm\u00b2).",
+    "ground_truth_area_cm2": 2016.2,
+    "ground_truth_count": 1,
+    "has_a4": true,
+    "a4_quad": [
+      [
+        695.2999877929688,
+        236.5
+      ],
+      [
+        800.0,
+        243.8000030517578
+      ],
+      [
+        789.7000122070312,
+        391.5
+      ],
+      [
+        685.0,
+        384.20001220703125
+      ]
+    ],
+    "cal_mode": "auto"
+  },
+  "shadow_puddle_stress_test.jpg": {
+    "title": "Shadow, Puddle & Crack Stress Test",
+    "description": "Contains 1 real pothole alongside a cast shadow, reflective puddle, linear crack & smooth patch to verify false-positive rejection.",
+    "ground_truth_area_cm2": 1832.4,
+    "ground_truth_count": 1,
+    "has_a4": true,
+    "cal_mode": "auto"
+  },
+  "multi_pothole_highway.jpg": {
+    "title": "Multi-Pothole Highway Lane (3 Severities)",
+    "description": "Three distinct irregular potholes (Low, Moderate & Severe) with A4 reference (total ground truth: 3374.7 cm\u00b2).",
+    "ground_truth_area_cm2": 3374.7,
+    "ground_truth_count": 3,
+    "has_a4": true,
+    "cal_mode": "auto"
+  },
+  "tilted_perspective_pothole.jpg": {
+    "title": "Perspective-Tilted Camera Shot (~32\u00b0 Tilt)",
+    "description": "Tests homography rectification on an angled road frame with skewed A4 sheet (exact planar ground truth: 1813.7 cm\u00b2).",
+    "ground_truth_area_cm2": 1813.7,
+    "ground_truth_count": 1,
+    "has_a4": true,
+    "cal_mode": "auto"
+  },
+  "uncalibrated_large_crater.jpg": {
+    "title": "Uncalibrated Road Crater (px\u00b2 Guardrail)",
+    "description": "No reference sheet present \u2014 verifies PaveMetric strictly reports px\u00b2 only without fabricating physical cm\u00b2.",
+    "ground_truth_area_cm2": null,
+    "ground_truth_count": 1,
+    "has_a4": false,
+    "cal_mode": "none"
+  }
+}

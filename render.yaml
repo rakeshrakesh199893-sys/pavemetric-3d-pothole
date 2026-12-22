@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: pavemetric-3d-pothole
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: 8020
